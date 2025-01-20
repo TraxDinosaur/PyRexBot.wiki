@@ -1,8 +1,8 @@
-# PyBotRex 🦖
-A simple yet powerful Python library to create advanced Telegram bots effortlessly. Built on top of `python-telegram-bot`, PyBotRex provides intuitive methods to handle commands, messages, buttons, and more!
+# PyRexBot 🦖
+A simple yet powerful Python library to create advanced Telegram bots effortlessly. Built on top of `python-telegram-bot`, PyRexBot provides intuitive methods to handle commands, messages, buttons, and more!
 
 <p align="center">
-  <img src="https://i.ibb.co/vVx1xfb/Picsart-25-01-20-22-05-41-616.png" alt="PyBotRex Logo" width="300"/>
+  <img src="https://i.ibb.co/vVx1xfb/Picsart-25-01-20-22-05-41-616.png" alt="PyRexBot Logo" width="300"/>
 </p>
 
 ## Features 🚀
@@ -16,7 +16,7 @@ A simple yet powerful Python library to create advanced Telegram bots effortless
 
 ## Installation 🛠️
 
-Install PyBotRex using pip:
+Install PyRexBot using pip:
 ```bash
 pip install PyRexBot
 ```
@@ -31,16 +31,16 @@ cd PyRexBot
 
 ## Quick Start 🏁
 
-Here’s how to build a basic Telegram bot with **PyBotRex**.
+Here’s how to build a basic Telegram bot with **PyRexBot**.
 
 ### 1. Initialize the Bot
-Create a new bot using BotFather and get the API token. Then, initialize PyBotRex:
+Create a new bot using BotFather and get the API token. Then, initialize PyRexBot:
 
 ```python
-from PyRexBot  import PyBotRex
+from PyRexBot  import PyRexBot
 
 # Replace 'YOUR_BOT_TOKEN' with your Telegram bot token
-bot = PyBotRex(token="YOUR_BOT_TOKEN")
+bot = PyRexBot(token="YOUR_BOT_TOKEN")
 ```
 
 ### 2. Add a Command
@@ -48,7 +48,7 @@ Add a `/start` command to greet users:
 
 ```python
 async def start_command(update, context):
-    await bot.reply(update, "Welcome to PyBotRex! 🦖")
+    await bot.reply(update, "Welcome to PyRexBot! 🦖")
 
 bot.add_command("start", start_command)
 ```
@@ -70,7 +70,7 @@ bot.start(webhook_url="https://your-webhook-url.com", port=8443)
 
 ### **Initialization**
 ```python
-PyBotRex(token: str)
+PyRexBot(token: str)
 ```
 - **`token`**: Telegram bot token obtained from BotFather.
 
@@ -232,7 +232,7 @@ bot.start()
 ```python
 async def start(update, context):
     buttons = bot.create_buttons([("Yes", "yes_callback"), ("No", "no_callback")])
-    await bot.reply(update, "Do you like PyBotRex?", buttons)
+    await bot.reply(update, "Do you like PyRexBot?", buttons)
 
 async def button_handler(update, context):
     query = update.callback_query
@@ -252,7 +252,7 @@ Feel free to contribute by reporting issues or submitting pull requests on [GitH
 ---
 
 ## License 📄
-PyBotRex is licensed under the [CC-BY-SA 4.0 License](https://github.com/TraxDinosaur/PyRexBot/blob/main/LICENSE).
+PyRexBot is licensed under the [CC-BY-SA 4.0 License](https://github.com/TraxDinosaur/PyRexBot/blob/main/LICENSE).
 
 ---
 
