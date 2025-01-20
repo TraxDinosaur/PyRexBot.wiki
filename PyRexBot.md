@@ -16,15 +16,15 @@ A simple yet powerful Python library to create advanced Telegram bots effortless
 
 ## Installation 🛠️
 
-Install PyBotRex using pip (coming soon):
+Install PyBotRex using pip:
 ```bash
-pip install pybotrex
+pip install PyRexBot
 ```
 
 For now, clone the repository:
 ```bash
-git clone https://github.com/your-repo/pybotrex.git
-cd pybotrex
+git clone https://github.com/TraxDinosaur/PyRexBot.git
+cd PyRexBot 
 ```
 
 ---
@@ -37,7 +37,7 @@ Here’s how to build a basic Telegram bot with **PyBotRex**.
 Create a new bot using BotFather and get the API token. Then, initialize PyBotRex:
 
 ```python
-from pybotrex import PyBotRex
+from PyRexBot  import PyBotRex
 
 # Replace 'YOUR_BOT_TOKEN' with your Telegram bot token
 bot = PyBotRex(token="YOUR_BOT_TOKEN")
