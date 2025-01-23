@@ -20,13 +20,6 @@ Install PyRexBot using pip:
 ```bash
 pip install PyRexBot
 ```
-
-For now, clone the repository:
-```bash
-git clone https://github.com/TraxDinosaur/PyRexBot.git
-cd PyRexBot 
-```
-
 ---
 
 ## Quick Start 🏁
